@@ -1,4 +1,4 @@
-# Anlık Kur Bilgilerini Gösteren ve Hesaplayan Mobil Uygulama
+### Anlık Kur Bilgilerini Gösteren ve Hesaplayan Mobil Uygulama
 
 ### **Kullanılan teknoloji :** React Native, Axios Kütüphanesi
 
